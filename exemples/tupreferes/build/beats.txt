@@ -1,0 +1,14 @@
+beat  1    0.00-  4.39  Tu préfères ne plus jamais avoir froid, ou ne plus jamais avoir chaud ?
+beat  2    4.92-  7.47  Voyager dans le passé, ou dans le futur ?
+beat  3    7.99- 11.61  Un million d'euros maintenant, ou dix mille par mois à vie ?
+beat  4   12.13- 13.47  Réponds en commentaire.
+
+mots accentués :
+  beat  1    2.09  froid,
+  beat  1    4.07  chaud ?
+  beat  2    5.92  passé,
+  beat  2    7.15  futur ?
+  beat  3    9.10  maintenant,
+  beat  3   11.23  à
+  beat  3   11.39  vie ?
+  beat  4   12.84  commentaire.

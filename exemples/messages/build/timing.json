@@ -1,0 +1,341 @@
+{
+ "duree": 17.371,
+ "langue": "fr",
+ "fournisseur": "fichier+pauses(6)",
+ "estime": false,
+ "beats": [
+  {
+   "i": 1,
+   "texte": "Elle a reçu ce message de sa banque.",
+   "s": 0.0,
+   "e": 1.963
+  },
+  {
+   "i": 2,
+   "texte": "Votre compte est bloqué. Cliquez ici pour le débloquer.",
+   "s": 2.8,
+   "e": 5.854
+  },
+  {
+   "i": 3,
+   "texte": "Elle a failli cliquer. Puis elle a remarqué un détail.",
+   "s": 6.264,
+   "e": 9.285
+  },
+  {
+   "i": 4,
+   "texte": "Une vraie banque ne te demande jamais tes codes par SMS.",
+   "s": 9.87,
+   "e": 13.939
+  },
+  {
+   "i": 5,
+   "texte": "Partage pour protéger tes proches.",
+   "s": 14.613999999999999,
+   "e": 16.591
+  }
+ ],
+ "mots": [
+  {
+   "t": "Elle",
+   "s": 0.0,
+   "e": 0.252,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "a",
+   "s": 0.274,
+   "e": 0.389,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "reçu",
+   "s": 0.399,
+   "e": 0.651,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "ce",
+   "s": 0.673,
+   "e": 0.833,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "message",
+   "s": 0.847,
+   "e": 1.237,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "de",
+   "s": 1.27,
+   "e": 1.431,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "sa",
+   "s": 1.445,
+   "e": 1.605,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "banque.",
+   "s": 1.619,
+   "e": 1.963,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "Votre",
+   "s": 2.86,
+   "e": 3.076,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "compte",
+   "s": 3.095,
+   "e": 3.345,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "est",
+   "s": 3.366,
+   "e": 3.516,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "bloqué.",
+   "s": 3.529,
+   "e": 3.779,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "Cliquez",
+   "s": 4.553,
+   "e": 4.875,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "ici",
+   "s": 4.902,
+   "e": 5.073,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "pour",
+   "s": 5.087,
+   "e": 5.295,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "le",
+   "s": 5.313,
+   "e": 5.446,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "débloquer.",
+   "s": 5.457,
+   "e": 5.854,
+   "beat": 2,
+   "emph": true
+  },
+  {
+   "t": "Elle",
+   "s": 6.324,
+   "e": 6.547,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "a",
+   "s": 6.566,
+   "e": 6.668,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "failli",
+   "s": 6.677,
+   "e": 6.981,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "cliquer.",
+   "s": 7.008,
+   "e": 7.352,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "Puis",
+   "s": 8.051,
+   "e": 8.238,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "elle",
+   "s": 8.254,
+   "e": 8.441,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "a",
+   "s": 8.457,
+   "e": 8.542,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "remarqué",
+   "s": 8.55,
+   "e": 8.873,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "un",
+   "s": 8.901,
+   "e": 9.02,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "détail.",
+   "s": 9.03,
+   "e": 9.285,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "Une",
+   "s": 9.93,
+   "e": 10.202,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "vraie",
+   "s": 10.225,
+   "e": 10.617,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "banque",
+   "s": 10.652,
+   "e": 11.104,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "ne",
+   "s": 11.143,
+   "e": 11.354,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "te",
+   "s": 11.373,
+   "e": 11.584,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "demande",
+   "s": 11.602,
+   "e": 12.115,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "jamais",
+   "s": 12.16,
+   "e": 12.612,
+   "beat": 4,
+   "emph": true
+  },
+  {
+   "t": "tes",
+   "s": 12.651,
+   "e": 12.923,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "codes",
+   "s": 12.947,
+   "e": 13.339,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "par",
+   "s": 13.373,
+   "e": 13.644,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "SMS.",
+   "s": 13.668,
+   "e": 13.939,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "Partage",
+   "s": 14.674,
+   "e": 15.093,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "pour",
+   "s": 15.129,
+   "e": 15.4,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "protéger",
+   "s": 15.423,
+   "e": 15.891,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "tes",
+   "s": 15.932,
+   "e": 16.153,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "proches.",
+   "s": 16.172,
+   "e": 16.591,
+   "beat": 5,
+   "emph": true
+  }
+ ]
+}

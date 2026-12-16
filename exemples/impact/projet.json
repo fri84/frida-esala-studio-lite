@@ -1,0 +1,16 @@
+{
+  "titre": "Tu n'as pas le temps ?",
+  "format": "impact",
+  "langue": "fr",
+  "aspect": "9:16",
+  "rythme": "tiktok",
+  "voix": {
+    "fournisseur": "gratuit",
+    "vitesse": 1.08
+  },
+  "legendes": true,
+  "legendeMots": 3,
+  "sons": true,
+  "barreProgression": true,
+  "transition": null
+}

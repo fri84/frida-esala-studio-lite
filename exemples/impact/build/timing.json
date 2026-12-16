@@ -1,0 +1,264 @@
+{
+ "duree": 16.327,
+ "langue": "fr",
+ "fournisseur": "fichier+pauses(6)",
+ "estime": false,
+ "beats": [
+  {
+   "i": 1,
+   "texte": "Tu dis que tu n'as pas le temps ?",
+   "s": 0.0,
+   "e": 2.681
+  },
+  {
+   "i": 2,
+   "texte": "Une journée, c'est 1440 minutes.",
+   "s": 3.092,
+   "e": 6.223
+  },
+  {
+   "i": 3,
+   "texte": "Quinze minutes par jour, c'est 91 heures par an.",
+   "s": 7.032,
+   "e": 10.584
+  },
+  {
+   "i": 4,
+   "texte": "Assez pour apprendre une compétence entière.",
+   "s": 11.168999999999999,
+   "e": 13.404
+  },
+  {
+   "i": 5,
+   "texte": "Alors, tu commences quand ?",
+   "s": 14.065999999999999,
+   "e": 15.352
+  }
+ ],
+ "mots": [
+  {
+   "t": "Tu",
+   "s": 1.586,
+   "e": 1.688,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "dis",
+   "s": 1.697,
+   "e": 1.829,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "que",
+   "s": 1.84,
+   "e": 1.971,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "tu",
+   "s": 1.983,
+   "e": 2.085,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "n'as",
+   "s": 2.094,
+   "e": 2.225,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "pas",
+   "s": 2.237,
+   "e": 2.368,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "le",
+   "s": 2.38,
+   "e": 2.482,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "temps ?",
+   "s": 2.491,
+   "e": 2.681,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "Une",
+   "s": 3.152,
+   "e": 3.56,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "journée,",
+   "s": 3.596,
+   "e": 4.367,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "c'est",
+   "s": 5.181,
+   "e": 5.328,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "1440",
+   "s": 5.341,
+   "e": 5.943,
+   "beat": 2,
+   "emph": true
+  },
+  {
+   "t": "minutes.",
+   "s": 5.995,
+   "e": 6.223,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "Quinze",
+   "s": 7.092,
+   "e": 7.509,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "minutes",
+   "s": 7.545,
+   "e": 8.018,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "par",
+   "s": 8.059,
+   "e": 8.309,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "jour,",
+   "s": 8.331,
+   "e": 8.637,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "c'est",
+   "s": 9.008,
+   "e": 9.248,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "91",
+   "s": 9.269,
+   "e": 9.814,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "heures",
+   "s": 9.862,
+   "e": 10.189,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "par",
+   "s": 10.218,
+   "e": 10.414,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "an.",
+   "s": 10.431,
+   "e": 10.584,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "Assez",
+   "s": 11.229,
+   "e": 11.51,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "pour",
+   "s": 11.534,
+   "e": 11.772,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "apprendre",
+   "s": 11.792,
+   "e": 12.246,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "une",
+   "s": 12.285,
+   "e": 12.48,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "compétence",
+   "s": 12.497,
+   "e": 12.993,
+   "beat": 4,
+   "emph": true
+  },
+  {
+   "t": "entière.",
+   "s": 13.037,
+   "e": 13.404,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "Alors,",
+   "s": 14.126,
+   "e": 14.403,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "tu",
+   "s": 14.427,
+   "e": 14.576,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "commences",
+   "s": 14.589,
+   "e": 15.037,
+   "beat": 5,
+   "emph": false
+  },
+  {
+   "t": "quand ?",
+   "s": 15.076,
+   "e": 15.352,
+   "beat": 5,
+   "emph": true
+  }
+ ]
+}

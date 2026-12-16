@@ -1,0 +1,14 @@
+beat  1    0.00-  4.04  Le saviez-vous ? Sur l'Everest, il existe une zone de la mort.
+beat  2    4.57-  7.90  Au-dessus de 8 000 mètres, l'oxygène manque terriblement.
+beat  3    8.42- 11.00  Plus de 300 alpinistes y ont perdu la vie.
+beat  4   11.53- 14.65  Et beaucoup de corps n'ont jamais pu être redescendus.
+
+mots accentués :
+  beat  1    3.08  zone
+  beat  1    3.38  de
+  beat  1    3.58  la
+  beat  1    3.77  mort.
+  beat  2    5.33  8
+  beat  2    5.49  000
+  beat  3    8.98  300
+  beat  4   14.03  redescendus.

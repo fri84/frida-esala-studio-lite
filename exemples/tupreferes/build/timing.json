@@ -1,0 +1,279 @@
+{
+ "duree": 14.048,
+ "langue": "fr",
+ "fournisseur": "estimation",
+ "estime": true,
+ "beats": [
+  {
+   "i": 1,
+   "texte": "Tu préfères ne plus jamais avoir froid, ou ne plus jamais avoir chaud ?",
+   "s": 0.0,
+   "e": 4.39
+  },
+  {
+   "i": 2,
+   "texte": "Voyager dans le passé, ou dans le futur ?",
+   "s": 4.915,
+   "e": 7.468
+  },
+  {
+   "i": 3,
+   "texte": "Un million d'euros maintenant, ou dix mille par mois à vie ?",
+   "s": 7.993000000000001,
+   "e": 11.608
+  },
+  {
+   "i": 4,
+   "texte": "Réponds en commentaire.",
+   "s": 12.133,
+   "e": 13.466
+  }
+ ],
+ "mots": [
+  {
+   "t": "Tu",
+   "s": 0.15,
+   "e": 0.317,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "préfères",
+   "s": 0.347,
+   "e": 0.819,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "ne",
+   "s": 0.849,
+   "e": 1.016,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "plus",
+   "s": 1.046,
+   "e": 1.314,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "jamais",
+   "s": 1.344,
+   "e": 1.714,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "avoir",
+   "s": 1.744,
+   "e": 2.064,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "froid,",
+   "s": 2.094,
+   "e": 2.413,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "ou",
+   "s": 2.629,
+   "e": 2.795,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "ne",
+   "s": 2.825,
+   "e": 2.992,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "plus",
+   "s": 3.022,
+   "e": 3.29,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "jamais",
+   "s": 3.32,
+   "e": 3.691,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "avoir",
+   "s": 3.721,
+   "e": 4.04,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "chaud ?",
+   "s": 4.07,
+   "e": 4.39,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "Voyager",
+   "s": 4.975,
+   "e": 5.396,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "dans",
+   "s": 5.426,
+   "e": 5.695,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "le",
+   "s": 5.725,
+   "e": 5.892,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "passé,",
+   "s": 5.922,
+   "e": 6.241,
+   "beat": 2,
+   "emph": true
+  },
+  {
+   "t": "ou",
+   "s": 6.456,
+   "e": 6.623,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "dans",
+   "s": 6.653,
+   "e": 6.921,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "le",
+   "s": 6.951,
+   "e": 7.118,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "futur ?",
+   "s": 7.148,
+   "e": 7.468,
+   "beat": 2,
+   "emph": true
+  },
+  {
+   "t": "Un",
+   "s": 8.053,
+   "e": 8.22,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "million",
+   "s": 8.25,
+   "e": 8.671,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "d'euros",
+   "s": 8.701,
+   "e": 9.071,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "maintenant,",
+   "s": 9.101,
+   "e": 9.676,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "ou",
+   "s": 9.891,
+   "e": 10.057,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "dix",
+   "s": 10.087,
+   "e": 10.305,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "mille",
+   "s": 10.335,
+   "e": 10.654,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "par",
+   "s": 10.684,
+   "e": 10.902,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "mois",
+   "s": 10.932,
+   "e": 11.201,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "à",
+   "s": 11.231,
+   "e": 11.36,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "vie ?",
+   "s": 11.39,
+   "e": 11.608,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "Réponds",
+   "s": 12.193,
+   "e": 12.615,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "en",
+   "s": 12.645,
+   "e": 12.811,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "commentaire.",
+   "s": 12.841,
+   "e": 13.466,
+   "beat": 4,
+   "emph": true
+  }
+ ]
+}

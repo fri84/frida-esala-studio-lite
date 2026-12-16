@@ -1,0 +1,293 @@
+{
+ "duree": 15.233,
+ "langue": "fr",
+ "fournisseur": "estimation",
+ "estime": true,
+ "beats": [
+  {
+   "i": 1,
+   "texte": "Le saviez-vous ? Sur l'Everest, il existe une zone de la mort.",
+   "s": 0.0,
+   "e": 4.043
+  },
+  {
+   "i": 2,
+   "texte": "Au-dessus de 8 000 mètres, l'oxygène manque terriblement.",
+   "s": 4.5680000000000005,
+   "e": 7.898
+  },
+  {
+   "i": 3,
+   "texte": "Plus de 300 alpinistes y ont perdu la vie.",
+   "s": 8.424,
+   "e": 11.002
+  },
+  {
+   "i": 4,
+   "texte": "Et beaucoup de corps n'ont jamais pu être redescendus.",
+   "s": 11.527,
+   "e": 14.651
+  }
+ ],
+ "mots": [
+  {
+   "t": "Le",
+   "s": 0.15,
+   "e": 0.317,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "saviez-vous ?",
+   "s": 0.347,
+   "e": 0.921,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "Sur",
+   "s": 1.303,
+   "e": 1.52,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "l'Everest,",
+   "s": 1.55,
+   "e": 2.022,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "il",
+   "s": 2.238,
+   "e": 2.404,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "existe",
+   "s": 2.434,
+   "e": 2.805,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "une",
+   "s": 2.835,
+   "e": 3.052,
+   "beat": 1,
+   "emph": false
+  },
+  {
+   "t": "zone",
+   "s": 3.082,
+   "e": 3.351,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "de",
+   "s": 3.381,
+   "e": 3.547,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "la",
+   "s": 3.577,
+   "e": 3.744,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "mort.",
+   "s": 3.774,
+   "e": 4.043,
+   "beat": 1,
+   "emph": true
+  },
+  {
+   "t": "Au-dessus",
+   "s": 4.628,
+   "e": 5.1,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "de",
+   "s": 5.13,
+   "e": 5.297,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "8",
+   "s": 5.327,
+   "e": 5.457,
+   "beat": 2,
+   "emph": true
+  },
+  {
+   "t": "000",
+   "s": 5.487,
+   "e": 5.704,
+   "beat": 2,
+   "emph": true
+  },
+  {
+   "t": "mètres,",
+   "s": 5.734,
+   "e": 6.105,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "l'oxygène",
+   "s": 6.32,
+   "e": 6.792,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "manque",
+   "s": 6.822,
+   "e": 7.192,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "terriblement.",
+   "s": 7.222,
+   "e": 7.898,
+   "beat": 2,
+   "emph": false
+  },
+  {
+   "t": "Plus",
+   "s": 8.484,
+   "e": 8.752,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "de",
+   "s": 8.782,
+   "e": 8.949,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "300",
+   "s": 8.979,
+   "e": 9.197,
+   "beat": 3,
+   "emph": true
+  },
+  {
+   "t": "alpinistes",
+   "s": 9.227,
+   "e": 9.801,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "y",
+   "s": 9.831,
+   "e": 9.96,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "ont",
+   "s": 9.99,
+   "e": 10.208,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "perdu",
+   "s": 10.238,
+   "e": 10.557,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "la",
+   "s": 10.587,
+   "e": 10.754,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "vie.",
+   "s": 10.784,
+   "e": 11.002,
+   "beat": 3,
+   "emph": false
+  },
+  {
+   "t": "Et",
+   "s": 11.587,
+   "e": 11.754,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "beaucoup",
+   "s": 11.784,
+   "e": 12.256,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "de",
+   "s": 12.286,
+   "e": 12.453,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "corps",
+   "s": 12.483,
+   "e": 12.802,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "n'ont",
+   "s": 12.832,
+   "e": 13.101,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "jamais",
+   "s": 13.131,
+   "e": 13.501,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "pu",
+   "s": 13.531,
+   "e": 13.698,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "être",
+   "s": 13.728,
+   "e": 13.996,
+   "beat": 4,
+   "emph": false
+  },
+  {
+   "t": "redescendus.",
+   "s": 14.026,
+   "e": 14.651,
+   "beat": 4,
+   "emph": true
+  }
+ ]
+}
