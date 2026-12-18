@@ -20,6 +20,8 @@ Ce skill a besoin d'un ordinateur (Node, ffmpeg, Python, un navigateur sans fen�
 2. Dans `~/.claude/skills/frida-esala-studio-lite` : `npm install`, puis `npm run navigateur` (navigateur privé d'environ 100 Mo, son navigateur habituel n'est pas touché), puis `npm run python` (voix gratuite).
 3. Node, ffmpeg ou Python manquent ? Demandez avant d'installer. Mac : `brew install node ffmpeg python` (sans Homebrew : https://brew.sh, qu'elle lance elle-même). Windows : `winget install OpenJS.NodeJS.LTS Gyan.FFmpeg Python.Python.3.12`, puis rouvrir le terminal.
 4. `node tools/studio.mjs verifier`. Corrigez chaque ✗ un par un. Les ○ sont facultatifs.
+
+**Outils Python** (`voix.py`) : lancez-les avec le Python du skill. Mac : `.venv/bin/python3 tools/…`. Windows (PowerShell) : `.venv\Scripts\python.exe tools\…` ; n'utilisez pas `python3`, qui ouvre souvent le Microsoft Store.
 5. Enchaînez directement sur la visite guidée : `guides/visite.md`.
 
 **Clé ElevenLabs (facultative).** Ne demandez jamais une clé dans le chat, ne l'affichez jamais. Créez le fichier et ouvrez-le pour elle :
